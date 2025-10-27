@@ -1,0 +1,16 @@
+{
+  "name": "SignEase AI",
+  "short_name": "SignEase",
+  "description": "Real-time sign language to speech translator",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
